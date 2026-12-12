@@ -1,6 +1,5 @@
 <p align="center">
   <img src="logos/mis_notas.png" width="64" alt="Mis Notas">&nbsp;
-  <img src="logos/mis_tareas.png" width="64" alt="Mis Tareas">&nbsp;
   <img src="logos/mis_marcadores.png" width="64" alt="Mis Marcadores">&nbsp;
   <img src="logos/mispodcast.png" width="64" alt="Mis Podcast">&nbsp;
   <img src="logos/mis_2fa.png" width="64" alt="Mis 2FA">
@@ -22,7 +21,7 @@
 
 ---
 
-**Mis Apps** es una familia de aplicaciones de software libre que comparten diseño, filosofía y forma de sincronizar. Cada una resuelve una cosa concreta (notas, tareas, marcadores, podcasts, códigos 2FA) y todas funcionan **sin cuenta y sin conexión**. Si quieres llevarlas a otros dispositivos, se sincronizan con **tu propio servidor Nextcloud**, no con el nuestro.
+**Mis Apps** es una familia de aplicaciones de software libre que comparten diseño, filosofía y forma de sincronizar. Cada una resuelve una cosa concreta (notas, marcadores, podcasts, códigos 2FA) y todas funcionan **sin cuenta y sin conexión**. Si quieres llevarlas a otros dispositivos, se sincronizan con **tu propio servidor Nextcloud**, no con el nuestro.
 
 ## 📱 Las apps
 
@@ -33,14 +32,6 @@
       <b><a href="https://github.com/MisApps-labs/mis_notas">Mis Notas</a></b><br>
       Notas en Markdown con carpetas, imágenes y listas de tareas. Cifrado de extremo a extremo (AES-256-GCM).<br>
       <sub>Android · <a href="https://github.com/MisApps-labs/mis_notas_desktop">Escritorio</a> · <a href="https://github.com/MisApps-labs/mis_notas_extensiones">Extensión de navegador</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><img src="logos/mis_tareas.png" width="56" alt=""></td>
-    <td>
-      <b><a href="https://github.com/MisApps-labs/mis_tareas">Mis Tareas</a></b><br>
-      Listas y recados tan sencillos como la lista de la compra. Recordatorios, subtareas, listas compartidas y entrada inteligente.<br>
-      <sub>Android · Nextcloud Tasks (CalDAV) o archivos Markdown</sub>
     </td>
   </tr>
   <tr>
