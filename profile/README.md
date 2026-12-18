@@ -38,7 +38,7 @@
   <tr>
     <td align="center"><img src="logos/mis_tareas.png" width="56" alt=""></td>
     <td>
-      <b><a href="https://github.com/MisApps-labs/mis_tareas">Mis Tareas</a></b><br>
+      <b><a href="https://github.com/MisApps-labs/Mis_Tareas">Mis Tareas</a></b><br>
       Listas y recados tan sencillos como la lista de la compra. Recordatorios, subtareas, listas compartidas y entrada inteligente.<br>
       <sub>Android · Nextcloud Tasks (CalDAV) o archivos Markdown</sub>
     </td>
